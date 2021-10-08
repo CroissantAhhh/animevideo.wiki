@@ -24,6 +24,7 @@
 
 ## Albums
     * id
+    * name: name of the album
     * albumImageURL: external link to the album artwork
     * artistId: ID of the artist who composed the album
     * mediumId: ID of the anime/video game that the album belongs to
