@@ -1,1 +1,1 @@
-Welcome to the animevideo wiki!
+Welcome to the Avatune wiki!
