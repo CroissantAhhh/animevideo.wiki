@@ -20,6 +20,5 @@
 # 4. Song Comments
    * Users can leave comments on songs. They can add, edit, and delete comments posted by themselves
 
-# 5. User Profiles
-   * Profile pages for users that store their favorite songs, an optional description/bio, along with a section for tracks uploaded
-   * Shows other users followed and their followers
+# 5. Anime/Video Game Pages
+   * Pages that describe the specific anime or video game. Will have a variety of information, and also a list of associated albums and songs 
