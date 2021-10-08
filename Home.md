@@ -1,1 +1,3 @@
-Welcome to the Avatune wiki!
+Avatune is a music streaming site for anime and video game music and soundtrack
+
+![Logo](https://i.imgur.com/bYciwhR.jpg)
