@@ -1,0 +1,1 @@
+![Avatune Database Schema](https://i.imgur.com/A6x3Co4.png)
