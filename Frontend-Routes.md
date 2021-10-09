@@ -19,6 +19,9 @@ This web app uses the following API routes to dynamically update the page to cre
 
 ## Upload
   - `GET  /upload`
+  - `GET  /upload/media`
+  - `GET  /upload/album`
+  - `GET  /upload/track`
 
 ## Search
   - `GET /search`
