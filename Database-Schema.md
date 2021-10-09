@@ -41,3 +41,15 @@
     * body: text body of the comment
     * userId: ID of the user who posted the comment
     * trackId: ID of the track that the comment was posted under
+
+# Relationships:
+
+## One to Many:
+* One user can upload/post many tracks
+* One user can write/post many comments
+* One medium can have many albums
+* One medium can have many tracks
+* One artist can have many albums
+* One artist can have many tracks
+* One album can have many tracks
+* One track can have many comments
